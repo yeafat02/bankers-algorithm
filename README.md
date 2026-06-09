@@ -58,8 +58,8 @@ The program asks for input in this order:
 
 For a `5 x 3` example:
 
-- 5 processes: `P0` to `P4`
-- 3 resources: `R0`, `R1`, `R2`
+- 5 processes: `P1` to `P5`
+- 3 resources: `R1`, `R2`, `R3`
 
 ## Sample Safe Input
 
@@ -92,7 +92,7 @@ The system is in a safe state.
 One possible safe sequence:
 
 ```text
-P1 -> P3 -> P4 -> P0 -> P2
+P2 -> P4 -> P5 -> P1 -> P3
 ```
 
 ## Sample Unsafe Input
